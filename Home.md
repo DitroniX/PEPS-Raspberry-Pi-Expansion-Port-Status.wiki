@@ -1,3 +1,5 @@
+[Read the project updates](Updates).
+
 Welcome to the PEPS Raspberry Pi Expansion Port Status Monitor wiki!
 
 ![](https://github.com/DitroniX/PEPS-Raspberry-Pi-Expansion-Port-Status/blob/main/Datasheets%20and%20Information/PEPS%20-%20Raspberry%20Pi%20Expansion%20Port%20Status%20GPIO%20Monitor.jpg)
