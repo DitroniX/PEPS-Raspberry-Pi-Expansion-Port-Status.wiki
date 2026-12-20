@@ -7,3 +7,6 @@ Welcome to the PEPS Raspberry Pi Expansion Port Status Monitor wiki!
 ## Related board reference
 
 [Board devices and functions](https://github.com/DitroniX/PEPS-Raspberry-Pi-Expansion-Port-Status/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.
+
+
+[Graphical board diagram and printable PDF](https://github.com/DitroniX/PEPS-Raspberry-Pi-Expansion-Port-Status/wiki/Board-Devices-and-Interfaces-Diagram) · [Schematic diagrams](https://github.com/DitroniX/PEPS-Raspberry-Pi-Expansion-Port-Status/wiki/Schematic-Diagrams)
